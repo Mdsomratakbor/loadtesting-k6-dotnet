@@ -1,45 +1,51 @@
-# LoadTesting.Tests
+# LoadTesting
 
-This project hosts k6 load testing scripts for the `LoadTesting.Api` service.
+ASP.NET Core API with SQL Server + k6 load testing scripts (Docker-based) for smoke/simple/load/stress/spike/soak scenarios, with per-test HTML reports.
+
+## What’s included
+- `LoadTesting.Api`: .NET 9 Web API (Products CRUD, `/health`, Scalar UI at `/scalar`) with EF Core + SQL Server.
+- `LoadTesting.Tests`: k6 scripts and Docker Compose runner; per-test HTML summaries under `LoadTesting.Tests/results`.
+- Reports index: `LoadTesting.Tests/results/index.html` links to each generated report.
 
 ## Prerequisites
 - .NET 9 SDK
-- Docker Desktop or Docker Engine (for the official `grafana/k6` image)
+- Docker Desktop (Windows/macOS) or Docker Engine
+- SQL Server reachable locally (e.g., LocalDB/Express/Developer)
 
 ## Run the API locally (SQL Server)
 ```bash
-cd ../LoadTesting.Api
+cd LoadTesting.Api
 dotnet restore
-dotnet ef database update   # optional: DB is also created/migrated automatically on first run
+dotnet ef database update   # optional; DB is auto-migrated on first run
 dotnet run --urls http://localhost:5000
 ```
-The API targets SQL Server. By default it reads `ConnectionStrings:DefaultConnection` from `LoadTesting.Api/appsettings.json`. Base URL (for tests/docs): `http://localhost:5000` (or the URL you pass to `--urls`). Override the DB via environment variable if needed:
+Defaults to `ConnectionStrings:DefaultConnection` in `LoadTesting.Api/appsettings.json`. Override via env if needed, e.g.:
 ```bash
-# Example override (LocalDB)
+# LocalDB example
 export ASPNETCORE_ConnectionStrings__DefaultConnection="Server=(localdb)\\MSSQLLocalDB;Database=LoadTestingDb;Trusted_Connection=True;TrustServerCertificate=True"
 ```
-Database schema and seed data are applied automatically on first run.
 
-## Running k6 via Docker (API on localhost)
-Open a second terminal:
+## Run k6 tests via Docker (API on host)
+Open another terminal:
 ```bash
-cd ../LoadTesting.Tests
+cd LoadTesting.Tests
 ```
-Your API stays on the host; the k6 container reaches it via `host.docker.internal` (Docker Desktop). Set `BASE_URL` per run:
+The container reaches your host API via `host.docker.internal` (Docker Desktop). Examples:
 ```bash
-# Windows PowerShell
+# PowerShell
 docker compose run --rm -e BASE_URL="http://host.docker.internal:5000" k6 run /scripts/smoke_test.js
-
-# Windows cmd
-docker compose run --rm -e BASE_URL=http://host.docker.internal:5000 k6 run /scripts/smoke_test.js
-
-# Linux/macOS (Docker Desktop)
-docker compose run --rm -e BASE_URL=http://host.docker.internal:5000 k6 run /scripts/smoke_test.js
+docker compose run --rm k6 run /scripts/simple_test.js
+docker compose run --rm k6 run /scripts/load_test.js
+docker compose run --rm k6 run /scripts/stress_test.js
+docker compose run --rm k6 run /scripts/spike_test.js
+docker compose run --rm k6 run /scripts/soak_test.js
 ```
-Swap `smoke_test.js` with `simple_test.js`, `load_test.js`, `stress_test.js`, `spike_test.js`, or `soak_test.js` as needed. If `host.docker.internal` is unavailable (some Linux setups), use your host IP (often `http://172.17.0.1:5000`).
+Swap the script name as needed. If `host.docker.internal` is unavailable (some Linux setups), use your host IP (often `http://172.17.0.1:5000`).
 
-Notes:
-- On Linux, `extra_hosts` in `docker-compose.yml` maps `host.docker.internal` automatically; otherwise set `BASE_URL=http://172.17.0.1:5000` or your host IP.
-- k6 output files can be written under the mounted `./results` directory if you set `-e K6_OUT=csv=/results/metrics.csv`.
-- Make sure the API is running before executing any k6 script.
-- API docs (Scalar UI): `http://localhost:5000/scalar` (adjust if you change the port).
+## Reports
+- Each run writes an HTML summary to `LoadTesting.Tests/results/<script>.html`.
+- Open `LoadTesting.Tests/results/index.html` for a menu of all reports.
+- Optional CSV/JSON outputs: add `-e K6_OUT=csv=/results/metrics.csv` or `-e K6_SUMMARY_EXPORT="/results/summary.json"` to the `docker compose run` command.
+
+## API docs
+- Scalar UI: `http://localhost:5000/scalar` (adjust port if you change `--urls`).
