@@ -1,0 +1,11 @@
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\bin\Debug\net9.0\LoadTesting.Tests.deps.json
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\bin\Debug\net9.0\LoadTesting.Tests.dll
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\bin\Debug\net9.0\LoadTesting.Tests.pdb
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\obj\Debug\net9.0\LoadTesting.Tests.GeneratedMSBuildEditorConfig.editorconfig
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\obj\Debug\net9.0\LoadTesting.Tests.AssemblyInfoInputs.cache
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\obj\Debug\net9.0\LoadTesting.Tests.AssemblyInfo.cs
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\obj\Debug\net9.0\LoadTesting.Tests.csproj.CoreCompileInputs.cache
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\obj\Debug\net9.0\LoadTesting.Tests.dll
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\obj\Debug\net9.0\refint\LoadTesting.Tests.dll
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\obj\Debug\net9.0\LoadTesting.Tests.pdb
+G:\OfficeResearchProjects\TestingProject\LoadTesting\LoadTesting.Tests\obj\Debug\net9.0\ref\LoadTesting.Tests.dll

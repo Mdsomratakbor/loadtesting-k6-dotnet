@@ -1,0 +1,13 @@
+services:
+  k6:
+    image: grafana/k6:latest
+    entrypoint: ["k6"]
+    environment:
+      # Point to your locally running API. Defaults to host.docker.internal:5000 (works on Docker Desktop).
+      - BASE_URL=${BASE_URL:-http://host.docker.internal:5000}
+    volumes:
+      - ./scripts:/scripts
+      - ./results:/results
+    working_dir: /scripts
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

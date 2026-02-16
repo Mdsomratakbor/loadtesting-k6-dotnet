@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "4NYu5Jv3B1s4zlQqOrVEldRNWEecMsY9xY+PnXjfZc0=",
+  "Source": "LoadTesting.Api",
+  "BasePath": "_content/LoadTesting.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

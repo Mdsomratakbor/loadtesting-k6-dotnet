@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>k6 Reports Index</title>
+  <style>
+    :root { font-family: Arial, sans-serif; background: #0f172a; color: #e5e7eb; }
+    body { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+    p { color: #cbd5e1; }
+    ul { list-style: none; padding: 0; margin: 1rem 0 0; }
+    li { margin: 0.5rem 0; }
+    a { color: #7dd3fc; text-decoration: none; }
+    a:hover { color: #38bdf8; text-decoration: underline; }
+    .badge { display: inline-block; background: #1e293b; color: #cbd5e1; border-radius: 12px; padding: 2px 8px; font-size: 0.8rem; margin-left: 8px; }
+  </style>
+</head>
+<body>
+  <h1>k6 Reports</h1>
+  <p>Select a report to view the HTML summary. Run the corresponding script first to generate the file.</p>
+  <ul>
+    <li><a href="./smoke_test.html" target="_blank">Smoke Test</a><span class="badge">smoke_test.js</span></li>
+    <li><a href="./simple_test.html" target="_blank">Simple Test</a><span class="badge">simple_test.js</span></li>
+    <li><a href="./load_test.html" target="_blank">Load Test</a><span class="badge">load_test.js</span></li>
+    <li><a href="./stress_test.html" target="_blank">Stress Test</a><span class="badge">stress_test.js</span></li>
+    <li><a href="./spike_test.html" target="_blank">Spike Test</a><span class="badge">spike_test.js</span></li>
+    <li><a href="./soak_test.html" target="_blank">Soak Test</a><span class="badge">soak_test.js</span></li>
+  </ul>
+</body>
+</html>

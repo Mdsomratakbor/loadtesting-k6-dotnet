@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\OfficeResearchProjects\\TestingProject\\LoadTesting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C94A964-398A-47B8-B3DD-F3BFE86AC662}|LoadTesting.Api\\LoadTesting.Api.csproj|g:\\officeresearchprojects\\testingproject\\loadtesting\\loadtesting.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C94A964-398A-47B8-B3DD-F3BFE86AC662}|LoadTesting.Api\\LoadTesting.Api.csproj|solutionrelative:loadtesting.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C94A964-398A-47B8-B3DD-F3BFE86AC662}|LoadTesting.Api\\LoadTesting.Api.csproj|g:\\officeresearchprojects\\testingproject\\loadtesting\\loadtesting.api\\migrations\\20260216023451_initialmigrationfordatabasesetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C94A964-398A-47B8-B3DD-F3BFE86AC662}|LoadTesting.Api\\LoadTesting.Api.csproj|solutionrelative:loadtesting.api\\migrations\\20260216023451_initialmigrationfordatabasesetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C94A964-398A-47B8-B3DD-F3BFE86AC662}|LoadTesting.Api\\LoadTesting.Api.csproj|g:\\officeresearchprojects\\testingproject\\loadtesting\\loadtesting.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2C94A964-398A-47B8-B3DD-F3BFE86AC662}|LoadTesting.Api\\LoadTesting.Api.csproj|solutionrelative:loadtesting.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C94A964-398A-47B8-B3DD-F3BFE86AC662}|LoadTesting.Api\\LoadTesting.Api.csproj|g:\\officeresearchprojects\\testingproject\\loadtesting\\loadtesting.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2C94A964-398A-47B8-B3DD-F3BFE86AC662}|LoadTesting.Api\\LoadTesting.Api.csproj|solutionrelative:loadtesting.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260216023451_InitialMigrationForDatabasesetup.cs",
+              "DocumentMoniker": "G:\\OfficeResearchProjects\\TestingProject\\LoadTesting\\LoadTesting.Api\\Migrations\\20260216023451_InitialMigrationForDatabasesetup.cs",
+              "RelativeDocumentMoniker": "LoadTesting.Api\\Migrations\\20260216023451_InitialMigrationForDatabasesetup.cs",
+              "ToolTip": "G:\\OfficeResearchProjects\\TestingProject\\LoadTesting\\LoadTesting.Api\\Migrations\\20260216023451_InitialMigrationForDatabasesetup.cs",
+              "RelativeToolTip": "LoadTesting.Api\\Migrations\\20260216023451_InitialMigrationForDatabasesetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T02:34:51.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\OfficeResearchProjects\\TestingProject\\LoadTesting\\LoadTesting.Api\\Program.cs",
+              "RelativeDocumentMoniker": "LoadTesting.Api\\Program.cs",
+              "ToolTip": "G:\\OfficeResearchProjects\\TestingProject\\LoadTesting\\LoadTesting.Api\\Program.cs",
+              "RelativeToolTip": "LoadTesting.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T02:20:52.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "G:\\OfficeResearchProjects\\TestingProject\\LoadTesting\\LoadTesting.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "LoadTesting.Api\\appsettings.Development.json",
+              "ToolTip": "G:\\OfficeResearchProjects\\TestingProject\\LoadTesting\\LoadTesting.Api\\appsettings.Development.json",
+              "RelativeToolTip": "LoadTesting.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-16T02:12:42.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\OfficeResearchProjects\\TestingProject\\LoadTesting\\LoadTesting.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "LoadTesting.Api\\appsettings.json",
+              "ToolTip": "G:\\OfficeResearchProjects\\TestingProject\\LoadTesting\\LoadTesting.Api\\appsettings.json",
+              "RelativeToolTip": "LoadTesting.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-16T02:11:53.134Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
